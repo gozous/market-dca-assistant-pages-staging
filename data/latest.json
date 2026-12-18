@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-16T04:31:18.869649+00:00",
+  "generated_at_utc": "2026-12-18T00:54:15.434634+00:00",
   "rules_version": "v5-baa-credit-2026-10-31",
   "score_status": "complete",
   "missing_items": [],
   "inputs": {
-    "drawdown_pct": 11.836276754463782,
+    "drawdown_pct": 7.959274020026896,
     "cape_percentile": 89.44444444444444,
-    "fear_greed": 22.0857142857143,
-    "credit_spread_percentile": 14.409925752246972,
-    "hy_3y_percentile": 98.08429118773945,
-    "ism": 6.3,
+    "fear_greed": 32.0285714285714,
+    "credit_spread_percentile": 16.82945887868724,
+    "hy_3y_percentile": 97.96178343949045,
+    "ism": 2.3,
     "net_flow_index": null,
-    "vix": 25.399999618530273
+    "vix": 20.3799991607666
   },
   "data_quality": {
     "drawdown_pct": "live",
@@ -24,11 +24,9 @@
     "vix": "live"
   },
   "price_snapshot": {
-    "sp500_close": 6893.4599609375,
-    "sp500_date": "2026-12-15",
+    "sp500_close": 7196.60009765625,
+    "sp500_date": "2026-12-17",
     "sp500_series": [
-      7764.6401,
-      7706.0298,
       7704.1299,
       7743.4102,
       7683.6899,
@@ -86,14 +84,14 @@
       7046.5698,
       7066.1699,
       6984.5801,
-      6893.46
+      6893.46,
+      6974.0801,
+      7196.6001
     ],
-    "sp500_series_start": "2026-09-22",
-    "nasdaq100_close": 25728.478515625,
-    "nasdaq100_date": "2026-12-15",
+    "sp500_series_start": "2026-09-24",
+    "nasdaq100_close": 27406.294921875,
+    "nasdaq100_date": "2026-12-17",
     "nasdaq100_series": [
-      30732.4004,
-      30470.2891,
       30478.8594,
       30608.1309,
       30276.8105,
@@ -151,18 +149,18 @@
       25980.1191,
       26312.8496,
       25951.6309,
-      25728.4785
+      25728.4805,
+      26252.6797,
+      27406.2949
     ],
-    "nasdaq100_series_start": "2026-09-22",
-    "nasdaq100_drawdown_pct": 17.601554369823003,
+    "nasdaq100_series_start": "2026-09-24",
+    "nasdaq100_drawdown_pct": 12.22815213603563,
     "macro": {
       "usd_krw": {
-        "value": 1349.1800537109375,
-        "date": "2026-12-16",
-        "series_start": "2026-09-24",
+        "value": 1337.72998046875,
+        "date": "2026-12-18",
+        "series_start": "2026-09-28",
         "series": [
-          1362.5,
-          1367.36,
           1354.51,
           1359.5601,
           1350.5,
@@ -220,16 +218,16 @@
           1325.91,
           1323.3199,
           1323.24,
-          1349.1801
+          1340.89,
+          1353.2,
+          1337.73
         ]
       },
       "dxy": {
-        "value": 105.99700164794922,
-        "date": "2026-12-15",
-        "series_start": "2026-09-22",
+        "value": 106.03099822998047,
+        "date": "2026-12-17",
+        "series_start": "2026-09-24",
         "series": [
-          100.6,
-          101.1,
           101.29,
           100.97,
           101.2,
@@ -287,16 +285,16 @@
           105.67,
           105.51,
           105.92,
-          105.997
+          105.72,
+          106.62,
+          106.031
         ]
       },
       "us_2y": {
-        "value": 4.72,
-        "date": "2026-12-14",
-        "series_start": "2026-09-17",
+        "value": 4.71,
+        "date": "2026-12-16",
+        "series_start": "2026-09-21",
         "series": [
-          4.67,
-          4.76,
           4.76,
           4.71,
           4.85,
@@ -354,16 +352,16 @@
           4.78,
           4.78,
           4.74,
-          4.72
+          4.72,
+          4.67,
+          4.71
         ]
       },
       "us_10y": {
-        "value": 4.86,
-        "date": "2026-12-14",
-        "series_start": "2026-09-17",
+        "value": 4.9,
+        "date": "2026-12-16",
+        "series_start": "2026-09-21",
         "series": [
-          4.94,
-          5.01,
           4.96,
           4.96,
           5.11,
@@ -421,16 +419,16 @@
           4.92,
           4.93,
           4.88,
-          4.86
+          4.86,
+          4.84,
+          4.9
         ]
       },
       "us_10y_real": {
-        "value": 2.78,
-        "date": "2026-12-14",
-        "series_start": "2026-09-17",
+        "value": 2.81,
+        "date": "2026-12-16",
+        "series_start": "2026-09-21",
         "series": [
-          2.61,
-          2.68,
           2.62,
           2.63,
           2.76,
@@ -488,16 +486,16 @@
           2.81,
           2.8,
           2.79,
-          2.78
+          2.78,
+          2.77,
+          2.81
         ]
       },
       "hy_oas": {
-        "value": 3.85,
-        "date": "2026-12-14",
-        "series_start": "2026-09-22",
+        "value": 3.89,
+        "date": "2026-12-16",
+        "series_start": "2026-09-24",
         "series": [
-          2.68,
-          2.73,
           2.8,
           2.93,
           3.02,
@@ -555,16 +553,16 @@
           3.65,
           3.76,
           3.8,
-          3.85
+          3.85,
+          3.91,
+          3.89
         ]
       },
       "vix": {
-        "value": 25.399999618530273,
-        "date": "2026-12-15",
-        "series_start": "2026-09-23",
+        "value": 20.3799991607666,
+        "date": "2026-12-17",
+        "series_start": "2026-09-25",
         "series": [
-          15.18,
-          15.67,
           14.87,
           16.07,
           16.04,
@@ -622,19 +620,21 @@
           26.23,
           23.25,
           24.61,
-          25.4
+          25.4,
+          23.77,
+          20.38
         ]
       }
     }
   },
   "result": {
-    "total_score": 35.1,
+    "total_score": 31.8,
     "sub_scores": {
       "technical": {
-        "score": 6.1,
+        "score": 3.8,
         "max_score": 30,
-        "reason": "최근 1년 최고가보다 11.8% 낮은 가격이에요",
-        "raw_value": 11.836276754463782
+        "reason": "최근 1년 최고가보다 8.0% 낮은 가격이에요",
+        "raw_value": 7.959274020026896
       },
       "valuation": {
         "score": 2.1,
@@ -643,25 +643,25 @@
         "raw_value": 89.44444444444444
       },
       "fear_greed": {
-        "score": 19.5,
+        "score": 17.0,
         "max_score": 20,
         "reason": "지금 투자 심리는 '공포' 상태예요",
-        "raw_value": 22.0857142857143
+        "raw_value": 32.0285714285714
       },
       "rate_credit": {
-        "score": 1.4,
+        "score": 1.7,
         "max_score": 10,
-        "reason": "회사채 시장 분위기는 안정적인 편이에요(1986년 이후 하위 14%)",
-        "raw_value": 14.409925752246972
+        "reason": "회사채 시장 분위기는 안정적인 편이에요(1986년 이후 하위 17%)",
+        "raw_value": 16.82945887868724
       },
       "macro": {
-        "score": 2.5,
+        "score": 4.1,
         "max_score": 10,
         "reason": "제조업 경기는 지금 확장 국면이에요",
-        "raw_value": 6.3
+        "raw_value": 2.3
       }
     },
-    "buy_pct": 70,
+    "buy_pct": 50,
     "risk_warnings": [],
     "excluded_categories": [
       "flow"
@@ -671,8 +671,8 @@
     "drawdown_pct": {
       "high": 7818.93017578125,
       "high_date": "2026-10-06",
-      "close": 6893.4599609375,
-      "date": "2026-12-15",
+      "close": 7196.60009765625,
+      "date": "2026-12-17",
       "window": 252
     },
     "cape_percentile": {
@@ -686,56 +686,56 @@
       "lagged_percentile": 89.72222222222223
     },
     "fear_greed": {
-      "value": 22.0857142857143,
-      "rating": "extreme fear",
-      "timestamp": "2026-12-15T23:59:59+00:00",
-      "previous_close": 23.9428571428571,
-      "week_ago": 29.2857142857143,
-      "month_ago": 37.3714285714286,
-      "year_ago": 49.314285714285724
+      "value": 32.0285714285714,
+      "rating": "fear",
+      "timestamp": "2026-12-17T23:59:52+00:00",
+      "previous_close": 22.5714285714286,
+      "week_ago": 24.4857142857143,
+      "month_ago": 25.9505791505792,
+      "year_ago": 37.68571428571429
     },
     "credit_spread_percentile": {
-      "value": 1.62,
-      "date": "2026-12-14",
-      "month_ago_value": 1.47,
-      "month_ago_date": "2026-11-13",
+      "value": 1.65,
+      "date": "2026-12-16",
+      "month_ago_value": 1.5,
+      "month_ago_date": "2026-11-16",
       "year_low": 1.39,
       "year_high": 1.85,
       "all_low": 1.16,
       "all_high": 6.16,
       "all_median": 2.13,
       "since": "1986-01-02",
-      "n": 10237
+      "n": 10239
     },
     "hy_3y_percentile": {
-      "value": 3.85,
-      "date": "2026-12-14",
-      "month_ago_value": 3.23,
-      "month_ago_date": "2026-11-13",
+      "value": 3.89,
+      "date": "2026-12-16",
+      "month_ago_value": 3.34,
+      "month_ago_date": "2026-11-16",
       "year_low": 2.6,
-      "year_high": 3.85,
+      "year_high": 3.91,
       "all_low": 2.59,
       "all_high": 4.61,
       "all_median": 3.02,
       "since": "2023-12-18",
-      "n": 784
+      "n": 786
     },
     "ism": {
-      "value": 6.3,
-      "date": "2026-11-01",
-      "prev_value": 20.9,
-      "prev_date": "2026-10-01"
+      "value": 2.3,
+      "date": "2026-12-01",
+      "prev_value": 6.3,
+      "prev_date": "2026-11-01"
     }
   },
   "price_crosscheck": {
-    "checked": 10,
+    "checked": 9,
     "window": 10,
     "tolerance": 0.002,
-    "worst_date": "2026-12-02",
-    "worst_yahoo": 7401.259765625,
-    "worst_fred": 7401.26,
+    "worst_date": "2026-12-10",
+    "worst_yahoo": 7046.56982421875,
+    "worst_fred": 7046.57,
     "worst_diff_pct": 0.0,
-    "last_checked_date": "2026-12-15"
+    "last_checked_date": "2026-12-16"
   },
   "reduction_signals": {
     "thresholds": {
@@ -752,16 +752,16 @@
     },
     "R3": {
       "on": false,
-      "value": 14.409925752246972,
+      "value": 16.82945887868724,
       "validated": true
     },
     "R2": {
-      "on": true,
+      "on": false,
       "validated": true,
-      "close": 6893.4599609375,
-      "sma200": 7374.638662109375,
+      "close": 7196.60009765625,
+      "sma200": 7377.061413574219,
       "high": 7818.93017578125,
-      "drawdown_pct": 11.836276754463782
+      "drawdown_pct": 7.959274020026896
     }
   },
   "failure_reasons": {}
